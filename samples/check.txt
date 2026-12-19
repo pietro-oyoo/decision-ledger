@@ -1,0 +1,13 @@
+decision-ledger 0.1.0 - TEST_FITTIZIO_registro: 13 record(s), 6 conflict(s)
+  dangling_supersedes: 'TF-005' supersedes 'TF-099', which does not exist
+      files: TF-005.md
+  duplicate_id: 2 records use the id 'TF-006'
+      files: TEST_FITTIZIO_sottocartella/TF-006a.md, TEST_FITTIZIO_sottocartella/TF-006b.md
+  invalid_record: no front matter (a '---' block with id, topic and status)
+      files: TF-008.md
+  multiple_accepted: topic 'TEST_FITTIZIO_tema_A' has 2 accepted decisions that do not supersede each other: TF-001, TF-002
+      files: TF-001.md, TF-002.md
+  replaced_but_accepted: 'TF-010' is still 'accepted' although 'TF-011' supersedes it
+      files: TF-010.md, TF-011.md
+  supersede_cycle: 'TF-013' and the record that supersedes it supersede each other
+      files: TF-012.md, TF-013.md

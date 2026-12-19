@@ -1,0 +1,72 @@
+{
+  "records": 13,
+  "conflicts": [
+    {
+      "kind": "dangling_supersedes",
+      "ids": [
+        "TF-005",
+        "TF-099"
+      ],
+      "paths": [
+        "TF-005.md"
+      ],
+      "message": "'TF-005' supersedes 'TF-099', which does not exist"
+    },
+    {
+      "kind": "duplicate_id",
+      "ids": [
+        "TF-006"
+      ],
+      "paths": [
+        "TEST_FITTIZIO_sottocartella/TF-006a.md",
+        "TEST_FITTIZIO_sottocartella/TF-006b.md"
+      ],
+      "message": "2 records use the id 'TF-006'"
+    },
+    {
+      "kind": "invalid_record",
+      "ids": [],
+      "paths": [
+        "TF-008.md"
+      ],
+      "message": "no front matter (a '---' block with id, topic and status)"
+    },
+    {
+      "kind": "multiple_accepted",
+      "ids": [
+        "TF-001",
+        "TF-002"
+      ],
+      "paths": [
+        "TF-001.md",
+        "TF-002.md"
+      ],
+      "message": "topic 'TEST_FITTIZIO_tema_A' has 2 accepted decisions that do not supersede each other: TF-001, TF-002"
+    },
+    {
+      "kind": "replaced_but_accepted",
+      "ids": [
+        "TF-010",
+        "TF-011"
+      ],
+      "paths": [
+        "TF-010.md",
+        "TF-011.md"
+      ],
+      "message": "'TF-010' is still 'accepted' although 'TF-011' supersedes it"
+    },
+    {
+      "kind": "supersede_cycle",
+      "ids": [
+        "TF-012",
+        "TF-013"
+      ],
+      "paths": [
+        "TF-012.md",
+        "TF-013.md"
+      ],
+      "message": "'TF-013' and the record that supersedes it supersede each other"
+    }
+  ],
+  "skipped": []
+}
